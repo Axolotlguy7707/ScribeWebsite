@@ -1,0 +1,22 @@
+﻿body
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: saddlebrown;
+    color: white;
+    text-align: center;
+}
+
+button {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #662c00;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color .2s ease;
+}
+
+button:hover {
+    background-color: #804000;
+}
